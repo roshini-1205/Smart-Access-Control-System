@@ -70,11 +70,13 @@ This project demonstrates embedded systems programming, password authentication,
 
 ### Full Hardware Setup
 
-![Hardware Setup](full_setup.jpg)
+<img width="1536" height="1024" alt="full setup" src="https://github.com/user-attachments/assets/96709237-a84a-4ab9-96f6-c0cfbb8b4128" />
+
 
 ### Serial Monitor Output
 
-![Serial Monitor](serial_monitor.png)
+<img width="1600" height="816" alt="serial monitor" src="https://github.com/user-attachments/assets/9947f2c9-4962-4fe3-ab2f-bd814df3ffcf" />
+
 
 ---
 
